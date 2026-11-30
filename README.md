@@ -1,4 +1,4 @@
-# Integrity Guardian V5.9.0
+# Integrity Guardian V5.9.1
 
 *Your Data. Intact. In Your Control.*
 
@@ -71,11 +71,11 @@ Use **Help > Report a Bug** to preview and optionally include technical diagnost
 
 ## Installation and compatibility
 
-Download **Integrity.Guardian.V5.9.0.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
+Download **Integrity.Guardian.V5.9.1.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
 
 ## Help
 
-Open **Help > Help Document** or download the V5.9.0 Help PDF with the installer.
+Choose **Help > Help Document** to open **IG Documents** beside the installed app. Open **Integrity Guardian Help.pdf** from that folder. The Help PDF is also available with the installer download. **About > Legal Notices** opens the same folder for the Legal Notices PDF.
 
 Use **Help > Get Release Notifications** to follow new releases on GitHub. **Report a Bug** and **Suggest an Improvement** open drafts you can review and submit on GitHub.
 
