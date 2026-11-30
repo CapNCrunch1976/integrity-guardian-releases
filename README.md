@@ -1,4 +1,4 @@
-# Integrity Guardian V5.9.1
+# Integrity Guardian V5.9.2
 
 *Your Data. Intact. In Your Control.*
 
@@ -13,7 +13,7 @@ Before saving your first Integrity Guardian backup to a drive, choose **Prepare 
 Open **Backup** to run a backup with or without a profile. If a profile is selected, choose **Back Up Without a Profile** to save a backup directly under the current backup location. Both choices support encrypted and unencrypted backups. Use a profile to keep source and destination mappings together for repeated backups, recovery, and transfer.
 
 - **Backup.** Save an encrypted or unencrypted copy of selected files and folders. Choose **Latest**, **Dated**, or **Both**, then select **Review Backup**. Integrity Guardian verifies every new archive.
-- **Transfer.** Add missing files and folders and replace older files when the backup contains different, newer contents. Transfer keeps newer files, files with the same modification time, and items found only at the destination.
+- **Transfer.** Add missing files and folders and replace older files when the backup contains different, newer contents. Transfer keeps newer files, files with the same modification time, and items found only at the destination. For an individual folder backup, choose a parent folder to use the original folder name under it. Select **Use the selected folder directly** to transfer into the exact folder you choose. Check **Destination Preview** before continuing.
 - **Restore Entire Backup:** recover the selected backup to new or empty destination folders.
 - **Review:** choose Latest to use the newest complete backup automatically or choose Dated and select its backup date and time. Inspect every source and destination before starting. Missing or replaced set members stop review. Destinations are processed in order; completed destinations remain completed if a later destination fails or cancellation occurs, and results identify them.
 
@@ -71,7 +71,7 @@ Use **Help > Report a Bug** to preview and optionally include technical diagnost
 
 ## Installation and compatibility
 
-Download **Integrity.Guardian.V5.9.1.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
+Download **Integrity.Guardian.V5.9.2.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
 
 ## Help
 
