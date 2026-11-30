@@ -1,4 +1,4 @@
-# Integrity Guardian V5.8.0
+# Integrity Guardian V5.8.1
 
 *Your Data. Intact. In Your Control.*
 
@@ -17,7 +17,7 @@ Open **Backup** to run a backup with or without a profile. If a profile is selec
 - **Restore Entire Backup:** recover the selected backup to new or empty destination folders.
 - **Review:** choose Latest to use the newest complete backup automatically or choose Dated and select its backup date and time. Inspect every source and destination before starting. Missing or replaced set members stop review. Destinations are processed in order; completed destinations remain completed if a later destination fails or cancellation occurs, and results identify them.
 
-Profiles, Backup, Recovery, and Transfer show the sources in a scrollable companion window. If there is limited desktop space, choose **Show Sources**. **Review Transfer** shows the additions and replacements in **Planned Changes**. Select a file to see its full destination and modification times. Protected replacements require a supported local NTFS destination. On other destinations, a Transfer that would replace files stops before writing.
+Profiles, Backup, Recovery, and Transfer show the sources in a scrollable pane attached to the right of the main window. If there is limited desktop space, choose **Show Sources**. **Review Transfer** shows the additions and replacements in **Planned Changes**. Select a file to see its full destination and modification times. Protected replacements require a supported local NTFS destination. On other destinations, a Transfer that would replace files stops before writing.
 
 When you save both Latest and Dated copies, Integrity Guardian computes the archive checksum while copying it. This avoids reading the original archive again. Integrity Guardian still fully verifies the original archive and reads the Dated copy back to confirm it matches.
 
@@ -71,11 +71,11 @@ Use **Help > Report a Bug** to preview and optionally include technical diagnost
 
 ## Installation and compatibility
 
-Download **Integrity.Guardian.V5.8.0.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
+Download **Integrity.Guardian.V5.8.1.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
 
 ## Help
 
-Open **Help > Help Document** or download the V5.8.0 Help PDF with the installer.
+Open **Help > Help Document** or download the V5.8.1 Help PDF with the installer.
 
 Use **Help > Get Release Notifications** to follow new releases on GitHub. **Report a Bug** and **Suggest an Improvement** open drafts you can review and submit on GitHub.
 
