@@ -1,4 +1,4 @@
-# Integrity Guardian V5.8.2
+# Integrity Guardian V5.9.0
 
 *Your Data. Intact. In Your Control.*
 
@@ -27,7 +27,7 @@ Under **Backup options > Source Checksums**, choose **Check Every File** to calc
 
 For new encrypted backups, use **IG Password Cipher**. Choose **IGEH-25519-512** when the backup needs to open in a compatible older version of IG.
 
-Start with one folder using **+ Add Folder/File**. Folder sources default to **Original location**, the source path recorded in the selected backup. Choose **Choose another folder** when you need a different destination on this PC. File sources require a destination folder before recovery. Use a new or empty folder for each recovery destination and review the paths before confirming.
+Use **+ Add Folder/File > Browse Source**. Hold **Ctrl** and click each folder in **Choose Source Folder**, then choose **Select Folders**. The next source picker opens at the last location browsed on this PC. Folder sources default to **Original location**, the source path recorded in the selected backup. Choose **Choose another folder** when you need a different destination on this PC. File sources require a destination folder before recovery. Use a new or empty folder for each recovery destination and review the paths before confirming.
 
 ## Profiles and drive letters
 
@@ -71,11 +71,11 @@ Use **Help > Report a Bug** to preview and optionally include technical diagnost
 
 ## Installation and compatibility
 
-Download **Integrity.Guardian.V5.8.2.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
+Download **Integrity.Guardian.V5.9.0.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
 
 ## Help
 
-Open **Help > Help Document** or download the V5.8.2 Help PDF with the installer.
+Open **Help > Help Document** or download the V5.9.0 Help PDF with the installer.
 
 Use **Help > Get Release Notifications** to follow new releases on GitHub. **Report a Bug** and **Suggest an Improvement** open drafts you can review and submit on GitHub.
 
