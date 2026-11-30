@@ -1,4 +1,4 @@
-# Integrity Guardian V5.8.1
+# Integrity Guardian V5.8.2
 
 *Your Data. Intact. In Your Control.*
 
@@ -45,7 +45,7 @@ From Profile Settings, choose **Open Profile Backups** and select a backup. Ente
 
 The backup-storage location is separate from the recovery destinations. A drive can appear as `D:` at the office and `E:` at home. IG can recognize a remembered backup location when its drive letter changes. Use **Change Backup Location** or **Browse Profiles** if manual selection is needed.
 
-To reuse a profile on another PC, choose **Profiles > Browse Profiles > Import from Backup**, or use **Import from Backup** on the first-launch screen. Select a backup that contains the profile, even if it was copied to Downloads. Unlock encrypted backups with their password. Choose a location for future backups if prompted and review the imported paths before running a task.
+To reuse a profile on another PC, choose **Profiles > Browse Profiles > Import from Backup**, or use **Import from Backup** on the first-launch screen. Select any Latest or Dated archive from the profile, even if it was copied to Downloads. Unlock encrypted backups with their password. Choose a location for future backups if prompted and review the imported paths before running a task.
 
 On opening, IG scans attached USB storage in the background for existing stores, profiles and recognized standalone archives. Scanning leaves the backups and profiles as they are. A valid current selection is preserved. A remembered or unique profile can be reconnected; ambiguous choices are shown for selection. Use **Scan USB Backups** on the Main Menu to rescan after connecting a drive. Startup discovery is enabled by default and can be changed in Settings. If the scan misses your location, use **Change Backup Location** to browse to it.
 
@@ -71,11 +71,11 @@ Use **Help > Report a Bug** to preview and optionally include technical diagnost
 
 ## Installation and compatibility
 
-Download **Integrity.Guardian.V5.8.1.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
+Download **Integrity.Guardian.V5.8.2.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
 
 ## Help
 
-Open **Help > Help Document** or download the V5.8.1 Help PDF with the installer.
+Open **Help > Help Document** or download the V5.8.2 Help PDF with the installer.
 
 Use **Help > Get Release Notifications** to follow new releases on GitHub. **Report a Bug** and **Suggest an Improvement** open drafts you can review and submit on GitHub.
 
