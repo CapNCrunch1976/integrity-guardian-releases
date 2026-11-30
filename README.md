@@ -1,4 +1,4 @@
-# Integrity Guardian V5.6.1
+# Integrity Guardian V5.7.0
 
 *Your Data. Intact. In Your Control.*
 
@@ -18,6 +18,8 @@ Open **Backup** to run a backup with or without a profile. If a profile is selec
 - **Review:** choose Latest to use the newest complete backup automatically or choose Dated and select its backup date and time. Inspect every source and destination before starting. Missing or replaced set members stop review. Destinations are processed in order; completed destinations remain completed if a later destination fails or cancellation occurs, and results identify them.
 
 When you save both Latest and Dated copies, Integrity Guardian computes the archive checksum while copying it. This avoids reading the original archive again. Integrity Guardian still fully verifies the original archive and reads the Dated copy back to confirm it matches.
+
+Under **Backup options > Source Checksums**, choose **Check Every File** to calculate every source checksum before copying. **Check New and Changed Files** uses the most recent eligible verified backup and Windows change history to reuse checksums for unchanged files. The backup review shows the baseline date or that IG will check every file for this run. Both modes include every selected file and verify the completed archive.
 
 **Estimated Backup Time** learns from up to five recent successful runs with the same sources, backup location, and options. It adjusts for the current size and item count. New selections use a general estimate until a comparable run has completed.
 
@@ -39,7 +41,9 @@ Recovery and Transfer show a warning for mapped network drives, network folder p
 
 From Profile Settings, choose **Open Profile Backups** and select a backup. Enter its password if asked. IG Explorer shows its files and returns you to the same profile when you choose **Back to Profile**.
 
-The backup-storage location is separate from the recovery destinations. A drive can appear as `D:` at the office and `E:` at home. IG can recognize a remembered backup location when its drive letter changes. Use **Change Backup Location** or **Browse Profiles** if manual selection is needed. To reuse a profile on another PC, choose **Browse Profiles > Import from Backup** and review the paths after importing. A different drive at the old letter is not silently accepted.
+The backup-storage location is separate from the recovery destinations. A drive can appear as `D:` at the office and `E:` at home. IG can recognize a remembered backup location when its drive letter changes. Use **Change Backup Location** or **Browse Profiles** if manual selection is needed.
+
+To reuse a profile on another PC, choose **Profiles > Browse Profiles > Import from Backup**, or use **Import from Backup** on the first-launch screen. Select a backup that contains the profile, even if it was copied to Downloads. Unlock encrypted backups with their password. Choose a location for future backups if prompted and review the imported paths before running a task.
 
 On opening, IG scans attached USB storage in the background for existing stores, profiles and recognized standalone archives. Scanning leaves the backups and profiles as they are. A valid current selection is preserved. A remembered or unique profile can be reconnected; ambiguous choices are shown for selection. Use **Scan USB Backups** on the Main Menu to rescan after connecting a drive. Startup discovery is enabled by default and can be changed in Settings. If the scan misses your location, use **Change Backup Location** to browse to it.
 
@@ -65,11 +69,11 @@ Use **Help > Report a Bug** to preview and optionally include technical diagnost
 
 ## Installation and compatibility
 
-Download **Integrity.Guardian.V5.6.1.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
+Download **Integrity.Guardian.V5.6.2.Setup.exe** from the [latest release](https://github.com/CapNCrunch1976/integrity-guardian-releases/releases/latest) and run it to install or upgrade. One installer selects x64 or x86. Open existing profiles and supported backups in V5. Use **Open individual backup** for a standalone backup. Create a profile backup in V5 to start using complete backup sets.
 
 ## Help
 
-Open **Help > Help Document** or download the V5.6.1 Help PDF with the installer.
+Open **Help > Help Document** or download the V5.6.2 Help PDF with the installer.
 
 Use **Help > Get Release Notifications** to follow new releases on GitHub. **Report a Bug** and **Suggest an Improvement** open drafts you can review and submit on GitHub.
 
